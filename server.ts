@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import cors from 'cors';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -302,6 +303,15 @@ function buildDashboardData(
 
 async function startServer(): Promise<void> {
   const app = express();
+  app.use(
+  cors({
+    origin: [
+      'https://loopmyaiassistant.vercel.app',
+      'https://loopmyaiassistant-nvqbguvv5-spunkytech1.vercel.app',
+    ],
+    credentials: true,
+  })
+);
   app.use(express.json({ limit: '2mb' }));
 
   app.get('/api/health', (_req: Request, res: Response) => {
