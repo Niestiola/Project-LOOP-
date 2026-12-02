@@ -342,7 +342,7 @@ async function startServer(): Promise<void> {
     const found = db.users.find((u) => u.email.toLowerCase() === email.trim().toLowerCase());
     if (!found || password.trim().length < 4) {
       res.status(401).json({
-        error: 'Invalid credentials. Try elena@acmecorp.io with password loop-demo-2026.',
+        error: 'Invalid credentials.',
       });
       return;
     }

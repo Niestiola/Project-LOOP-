@@ -6,16 +6,16 @@ LOOP is a multi-tenant Voice-of-Customer (VoC) & customer-feedback intelligence 
 
 ---
 
-## Demo Credentials Checklist (Multi-Tenant & RBAC)
+## Demo Accounts (Multi-Tenant & RBAC)
 
-Use the built-in **Workspaces & RBAC Sessions** switcher (top-left workspace selector or bottom-left profile card) or log in with any of the seeded accounts below to verify role enforcement (`ADMIN`, `ANALYST`, `VIEWER`) and strict tenant isolation:
+Use the built-in **Workspaces & RBAC Sessions** switcher (top-left workspace selector or bottom-left profile card) to try the seeded accounts and verify role enforcement (`ADMIN`, `ANALYST`, `VIEWER`) and strict tenant isolation:
 
-| Role | Workspace (Tenant) | Name | Email | Demo Password | Permissions |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **ADMIN** | **Acme Corp** (`ws_acme`) | Elena Vance | `elena@acmecorp.io` | `loop-demo-2026` | Full access: manage members/roles, connectors, thresholds, ingest, triage, AI reports |
-| **ANALYST** | **Acme Corp** (`ws_acme`) | Liam Chen | `liam@acmecorp.io` | `loop-demo-2026` | Operational access: single/CSV ingest, channel sync, inline status triage, AI reclassify & reports |
-| **VIEWER** | **Acme Corp** (`ws_acme`) | Maya Patel | `maya@acmecorp.io` | `loop-demo-2026` | Read-only stakeholder: browse dashboard, inbox, trends, and run Ask LOOP queries (writes return `403`) |
-| **ADMIN** | **Finova Global** (`ws_finova`) | Henrik Lindqvist | `henrik@finova.io` | `loop-demo-2026` | Isolated tenant admin: sees only Finova Global signals, themes, and reports |
+| Role | Workspace (Tenant) | Name | Email | Permissions |
+| :--- | :--- | :--- | :--- | :--- |
+| **ADMIN** | **Acme Corp** (`ws_acme`) | Elena Vance | `elena@acmecorp.io` | Full access: manage members/roles, connectors, thresholds, ingest, triage, AI reports |
+| **ANALYST** | **Acme Corp** (`ws_acme`) | Liam Chen | `liam@acmecorp.io` | Operational access: single/CSV ingest, channel sync, inline status triage, AI reclassify & reports |
+| **VIEWER** | **Acme Corp** (`ws_acme`) | Maya Patel | `maya@acmecorp.io` | Read-only stakeholder: browse dashboard, inbox, trends, and run Ask LOOP queries (writes return `403`) |
+| **ADMIN** | **Finova Global** (`ws_finova`) | Henrik Lindqvist | `henrik@finova.io` | Isolated tenant admin: sees only Finova Global signals, themes, and reports |
 
 ---
 

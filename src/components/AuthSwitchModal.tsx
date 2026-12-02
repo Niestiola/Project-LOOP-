@@ -31,7 +31,7 @@ export function AuthSwitchModal({
   const [userName, setUserName] = useState('');
   const [email, setEmail] = useState('');
   const [loginEmail, setLoginEmail] = useState('elena@acmecorp.io');
-  const [loginPassword, setLoginPassword] = useState('loop-demo-2026');
+  const [loginPassword, setLoginPassword] = useState('');
   const [loadingId, setLoadingId] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
@@ -229,13 +229,6 @@ export function AuthSwitchModal({
                   onChange={(e) => setLoginPassword(e.target.value)}
                   className="w-full h-10 px-3 rounded-lg bg-surface-container-low border border-outline-variant/30 text-[14px]"
                 />
-              </div>
-              <div className="p-3 rounded-lg bg-surface-container-low font-metric text-[11px] text-secondary space-y-1">
-                <div className="font-semibold text-on-surface">Seeded Demo Credentials:</div>
-                <div>Admin: elena@acmecorp.io / loop-demo-2026</div>
-                <div>Analyst: liam@acmecorp.io / loop-demo-2026</div>
-                <div>Viewer: maya@acmecorp.io / loop-demo-2026</div>
-                <div>Tenant 2: henrik@finova.io / loop-demo-2026</div>
               </div>
               <button
                 type="submit"
