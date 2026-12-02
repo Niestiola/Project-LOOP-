@@ -13,6 +13,8 @@ import type {
   Workspace,
 } from '../types/loop';
 
+const API_BASE = import.meta.env.VITE_API_URL || '';
+
 export interface SessionContext {
   userId: string;
   workspaceId: string;
@@ -28,7 +30,7 @@ async function request<T>(
   headers.set('x-user-id', ctx.userId);
   headers.set('x-workspace-id', ctx.workspaceId);
 
-  const res = await fetch(url, {
+   const res = await fetch(`${API_BASE}${url}`, {
     ...options,
     headers,
   });
