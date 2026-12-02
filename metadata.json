@@ -1,0 +1,6 @@
+{
+  "name": "LOOP — Customer Feedback Signal Intelligence",
+  "description": "Omnichannel customer feedback ingestion, semantic sentiment analytics, and theme clustering workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
